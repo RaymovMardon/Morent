@@ -1,0 +1,193 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+:root {
+  --font: "Plus Jakarta Sans";
+}
+header {
+  position: fixed;
+  z-index: 100;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0px 2px 44px 0px rgba(0, 0, 0, 0.12);
+}
+header .favorites {
+  position: relative;
+}
+header .header-menu {
+  display: none;
+}
+header .favorites_counter {
+  position: absolute;
+  display: flex;
+  width: 100%;
+  color: red;
+  padding: 0 4px;
+  justify-content: flex-end;
+  flex-direction: row;
+  align-items: flex-start;
+}
+.bg-introcard:nth-child(1) {
+  background-image: url("../public/Rectangle.svg");
+}
+.introcard {
+  margin: 10px 0;
+}
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+#root {
+  background-color: rgba(246, 247, 249, 1);
+}
+input,
+textarea {
+  outline-color: oklch(0.64 0.19 258.76);
+}
+h2.intro {
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -3%;
+  vertical-align: middle;
+  color: white;
+}
+p.intro {
+  font-family: var(--font);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+  color: white;
+}
+.card div {
+  padding: 3px 0;
+}
+.card h4 {
+  font-family: var(--font);
+  color: black;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: -3%;
+  vertical-align: middle;
+}
+.card p {
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+  color: #90a3bf;
+}
+.card:hover {
+  background-color: #fcfcfc !important;
+  transition: all 0.2s;
+}
+.card-img-car {
+  height: 200px;
+}
+.notFound {
+  margin: auto;
+}
+.notFound div img {
+  border-radius: 1rem;
+}
+footer {
+  background-color: white;
+  padding: 30px 0px 0;
+}
+footer div h6 {
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+}
+
+footer div a {
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  text-align: right;
+  vertical-align: middle;
+}
+
+footer div h5 {
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+}
+
+footer div ul {
+  margin: 5px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer div ul li,
+p {
+  font-family: var(--font);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+  color: rgba(19, 19, 19, 0.6);
+}
+.filtercar-wrp {
+  justify-content: space-around;
+}
+
+@media only screen and (max-width: 1024px) {
+  .filtercar-wrp {
+    justify-content: space-around;
+  }
+}
+@media only screen and (max-width: 778px) {
+  header .header-menu {
+    display: block;
+    padding: 10px;
+    border-radius: 6px;
+    transition: all 0.2s;
+  }
+  header .header-menu:hover {
+    transition: all 0.2s;
+    background-color: aliceblue;
+  }
+  header .header-nav {
+    display: none;
+  }
+  .header-nav-two {
+    position: fixed;
+    width: 100%;
+
+    z-index: 1000;
+    margin: 100px 0;
+  }
+  .header-nav-two ul li div.favorites_counter {
+    position: absolute;
+    display: flex;
+    width: 0%;
+    color: red;
+    padding: 0 4px;
+    justify-content: flex-end;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+@media only screen and (max-width: 640px) {
+  .card-img-car {
+    height: auto;
+  }
+}
